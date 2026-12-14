@@ -1,13 +1,25 @@
-# Análisis de secuenciación de ARN de célula única (scRNA-seq) en poblaciones celulares no neuronales en la enfermedad de Alzheimer
 
-Breve descripción del proyecto.
 
-## Contenido
+# Single-cell RNA Sequencing (scRNA-seq) Analysis of Non-neuronal Cell Populations in Alzheimer's Disease
 
-- `TFM_BioInfo_ADF_Code.R`: script principal de análisis.
-- `Data`: contiene
-- 1) Los datos de expresión diferencial procesados que son la base del análisis. Análisis A: Comparación 2vs1 (cambios tempranos) y Comparación 3vs2 (Cambios tardíos). Análisis B: comparación entre fenotipos extremos.
-  2) La tabla de asociación de loci y riesgo o protección frente al desarrollo de la EA. 
-- `Results`: contiene las listas con los genes cosiderados como significativos teniendo en cuenta el logFC y p-valor ajustado.
+## Project Overview
 
-Ángel Deprada Fernández
+This project aims to investigate transcriptomic changes in non-neuronal cell populations associated with Alzheimer's disease (AD) progression using single-cell RNA sequencing (scRNA-seq) data.
+
+## Repository Structure
+
+- **`TFM_BioInfo_ADF_Code.R`**: Main R script containing the code used to perform the analyses and generate the results.
+
+- **`Data/`**: Contains the input datasets used throughout the analyses:
+  
+  1. **Differential gene expression data:** Processed datasets serving as the basis for the transcriptomic analyses.
+     - **Analysis A:** Comparison 2 vs. 1 (early changes) and comparison 3 vs. 2 (late changes).
+     - **Analysis B:** Comparisons between extreme phenotypes.
+  
+  2. **Genetic association data:** Table containing genetic loci associated with increased risk or potential protective effects against Alzheimer's disease.
+
+- **`Results/`**: Contains the outputs of the analyses, including lists of genes identified as differentially expressed according to the established significance criteria (logFC and adjusted p-value).
+
+---
+
+**Author:** Ángel Deprada Fernández
