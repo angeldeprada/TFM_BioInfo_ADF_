@@ -4,7 +4,7 @@
 # Fecha: 2026
 # Datos: Mathys et al. 2023, Cell
 # ============================================================
-setwd("C:/Users/angel/Dropbox/PC/Máster Bioinformática y Bioestadística_/2026_TFM_2")
+
 
 #Primero cargo los paquetes y las librerías:
 install.packages("tidyverse")
